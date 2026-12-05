@@ -1,0 +1,132 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080808;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 7%;
+  background: #111;
+  border-bottom: 1px solid #333;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #d9ad50;
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.hero {
+  min-height: 500px;
+  padding: 100px 10%;
+  background: linear-gradient(120deg, #111, #252015);
+}
+
+.hero h1 {
+  font-size: 55px;
+  margin: 20px 0;
+}
+
+.hero h1 span,
+h2 span {
+  color: #d9ad50;
+}
+
+.hero p {
+  color: #bbb;
+  line-height: 1.8;
+}
+
+.gold-button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 14px 25px;
+  background: #d9ad50;
+  color: black;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.features,
+.tasks {
+  padding: 70px 8%;
+  text-align: center;
+}
+
+.features h2,
+.tasks h2 {
+  margin-bottom: 30px;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.feature {
+  background: #171717;
+  padding: 30px;
+  border: 1px solid #333;
+  border-radius: 10px;
+}
+
+.feature h3 {
+  color: #d9ad50;
+  margin-bottom: 15px;
+}
+
+.feature p {
+  color: #aaa;
+  line-height: 1.6;
+}
+
+footer {
+  padding: 35px;
+  text-align: center;
+  background: #111;
+  color: #aaa;
+}
+
+@media (max-width: 750px) {
+  header {
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  nav {
+    flex-wrap: wrap;
+  }
+
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+}
