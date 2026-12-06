@@ -278,3 +278,23 @@ footer {
 #submissionList {
   margin-top: 20px;
 }
+.dashboard-nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  padding: 18px;
+  background: #171717;
+  border-bottom: 1px solid #d4af37;
+}
+
+.dashboard-nav a {
+  color: #d4af37;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.dashboard-nav a:hover {
+  color: #fff;
+}
