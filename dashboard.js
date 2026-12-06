@@ -40,7 +40,17 @@ if (!pendingError) {
   document.getElementById("pendingCount").textContent =
     pendingTotal ?? 0;
 }
+const { count: completedTotal, error: completedError } =
+  await supabaseClient
+    .from("task_submissions")
+    .select("*", { count: "exact", head: true })
+    .eq("user_id", session.user.id)
+    .eq("status", "completed");
 
+if (!completedError) {
+  document.getElementById("completedCount").textContent =
+    completedTotal ?? 0;
+}
   tasks.forEach(task => {
     const card = document.createElement("article");
     card.className = "task-card";
