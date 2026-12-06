@@ -69,7 +69,7 @@ taskButton.textContent = "View Task";
 taskButton.className = "task-button";
 
 taskButton.addEventListener("click", function () {
-  alert("Task details will be available soon!");
+  window.location.href = "task-details.html?id=" + task.id;
 });
 
 card.append(title, description, category, taskButton);
