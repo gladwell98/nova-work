@@ -16,7 +16,38 @@ document.addEventListener("DOMContentLoaded", async function () {
     }
 
     userEmail.textContent = "Logged in as: " + session.user.email;
+const tasksSection = document.getElementById("tasks");
 
+const { data: tasks, error: tasksError } = await supabaseClient
+  .from("tasks")
+  .select("id, title, description, reward_kes, category")
+  .eq("is_active", true);
+
+if (tasksError) {
+  console.error("Task loading error:", tasksError);
+} else {
+  const taskList = document.createElement("div");
+  taskList.className = "task-grid";
+
+  tasks.forEach(task => {
+    const card = document.createElement("article");
+    card.className = "task-card";
+
+    const title = document.createElement("h3");
+    title.textContent = task.title;
+
+    const description = document.createElement("p");
+    description.textContent = task.description || "No description available.";
+
+    const category = document.createElement("p");
+    category.textContent = "Category: " + (task.category || "General");
+
+    card.append(title, description, category);
+    taskList.appendChild(card);
+  });
+
+  tasksSection.appendChild(taskList);
+}
   } catch (error) {
     console.error("Dashboard error:", error);
     userEmail.textContent = "Unable to verify your session.";
