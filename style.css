@@ -237,4 +237,31 @@ footer {
     padding: 55px 6%;
   }
 }
+/* DASHBOARD STATISTICS */
 
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  margin: 30px 0;
+}
+
+.stat-card {
+  background: #191919;
+  border: 1px solid #b88632;
+  border-radius: 12px;
+  padding: 25px;
+  text-align: center;
+}
+
+.stat-card h3 {
+  color: #cccccc;
+  font-size: 16px;
+}
+
+.stat-card p {
+  color: #e5ad45;
+  font-size: 32px;
+  font-weight: bold;
+  margin: 15px 0 0;
+}
