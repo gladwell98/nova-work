@@ -357,3 +357,21 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+.dashboard-footer {
+  background: #111;
+  border-top: 1px solid #d4af37;
+  text-align: center;
+  padding: 30px 15px;
+  margin-top: 50px;
+}
+
+.dashboard-footer h3 {
+  color: #d4af37;
+  margin-bottom: 10px;
+}
+
+.dashboard-footer p {
+  color: #ccc;
+  margin: 8px 0;
+  font-size: 14px;
+}
