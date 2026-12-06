@@ -207,7 +207,32 @@ footer {
   nav {
     justify-content: center;
   }
+/* DASHBOARD WELCOME SECTION */
 
+.dashboard-welcome {
+  text-align: center;
+  padding: 35px 15px;
+  margin-bottom: 30px;
+  background: linear-gradient(120deg, #191919, #302514);
+  border: 1px solid #b88632;
+  border-radius: 15px;
+}
+
+.dashboard-welcome h2 {
+  color: #e5ad45;
+  font-size: 30px;
+}
+
+.dashboard-welcome p {
+  color: #cccccc;
+  line-height: 1.6;
+}
+
+.dashboard-welcome .tagline {
+  color: #e5ad45;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
   .hero {
     padding: 55px 6%;
   }
