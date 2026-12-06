@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Details | Nova Work</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1 class="logo">NOVA WORK</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="dashboard.html">Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="dashboard-container">
+    <section class="dashboard-welcome">
+      <p class="tagline">NOVA WORK OPPORTUNITY</p>
+      <h2 id="taskTitle">Task Details</h2>
+      <p id="taskDescription">Loading task information...</p>
+      <p id="taskCategory"></p>
+      <p id="taskReward"></p>
+      <p id="taskMessage"></p>
+      <a href="dashboard.html" class="register">Back to Dashboard</a>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase.js"></script>
+  <script src="task-details.js"></script>
+
+</body>
+</html>
