@@ -375,3 +375,20 @@ footer {
   margin: 8px 0;
   font-size: 14px;
 }
+.back-to-top {
+  display: block;
+  margin: 20px auto;
+  padding: 12px 22px;
+  background: #d4af37;
+  color: #111;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.back-to-top:hover {
+  background: #f1cf58;
+  transform: translateY(-2px);
+}
