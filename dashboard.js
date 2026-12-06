@@ -64,7 +64,15 @@ if (!completedError) {
     const category = document.createElement("p");
     category.textContent = "Category: " + (task.category || "General");
 
-    card.append(title, description, category);
+    const taskButton = document.createElement("button");
+taskButton.textContent = "View Task";
+taskButton.className = "task-button";
+
+taskButton.addEventListener("click", function () {
+  alert("Task details will be available soon!");
+});
+
+card.append(title, description, category, taskButton);
     taskList.appendChild(card);
   });
 
