@@ -16,6 +16,18 @@ document.addEventListener("DOMContentLoaded", async function () {
     }
 
     userEmail.textContent = "Logged in as: " + session.user.email;
+    const profileName = document.getElementById("profileName");
+const profileEmail = document.getElementById("profileEmail");
+
+if (profileName) {
+  profileName.textContent =
+    "Name: " + (session.user.user_metadata.full_name || "Nova Work User");
+}
+
+if (profileEmail) {
+  profileEmail.textContent =
+    "Email: " + session.user.email;
+}
 const tasksSection = document.getElementById("tasks");
 
 const { data: tasks, error: tasksError } = await supabaseClient
