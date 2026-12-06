@@ -26,6 +26,7 @@ const { data: tasks, error: tasksError } = await supabaseClient
 if (tasksError) {
   console.error("Task loading error:", tasksError);
 } else {
+  document.getElementById("availableCount").textContent = tasks.length;
   const taskList = document.createElement("div");
   taskList.className = "task-grid";
 
