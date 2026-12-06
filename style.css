@@ -47,3 +47,169 @@
 .auth-container a {
   color: #e5ad45;
 }
+
+/* NOVA WORK HOMEPAGE DESIGN */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #0b0b0b;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 22px 6%;
+  background: #111111;
+  border-bottom: 1px solid #b88632;
+}
+
+.logo {
+  color: #ffffff;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.logo span,
+h1 span,
+h2 span {
+  color: #e5ad45;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #e5ad45;
+}
+
+.auth {
+  display: flex;
+  gap: 12px;
+}
+
+.auth a,
+.btn {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.auth .login {
+  color: #e5ad45;
+  border: 1px solid #b88632;
+}
+
+.auth .register,
+.btn {
+  color: #111111;
+  background: #e5ad45;
+}
+
+.hero {
+  min-height: 420px;
+  display: flex;
+  align-items: center;
+  padding: 70px 8%;
+  background: linear-gradient(120deg, #111111, #252015);
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.tagline {
+  color: #e5ad45;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 6vw, 60px);
+  line-height: 1.15;
+  margin: 20px 0;
+}
+
+.description {
+  color: #cccccc;
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.features,
+#tasks {
+  padding: 65px 8%;
+  text-align: center;
+}
+
+.features h2,
+#tasks h2 {
+  font-size: 32px;
+  margin-bottom: 35px;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.feature {
+  background: #191919;
+  border: 1px solid #b88632;
+  border-radius: 12px;
+  padding: 25px;
+}
+
+.feature h3 {
+  color: #e5ad45;
+}
+
+.feature p {
+  color: #cccccc;
+  line-height: 1.6;
+}
+
+footer {
+  padding: 35px 8%;
+  text-align: center;
+  background: #111111;
+  border-top: 1px solid #b88632;
+  color: #cccccc;
+}
+
+@media (max-width: 700px) {
+  header {
+    flex-direction: column;
+  }
+
+  nav {
+    justify-content: center;
+  }
+
+  .hero {
+    padding: 55px 6%;
+  }
+}
+
