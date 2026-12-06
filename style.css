@@ -1,40 +1,49 @@
+/* AUTHENTICATION AND DASHBOARD */
 
-/* NOVA WORK TASK CARDS */
-
-.task-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 25px;
-  margin-top: 35px;
-}
-
-.task-card {
+.auth-container,
+.dashboard-container {
+  width: 90%;
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 30px;
   background: #191919;
   border: 1px solid #b88632;
   border-radius: 15px;
-  padding: 25px;
-  text-align: left;
-  transition: transform 0.3s ease;
+  color: white;
 }
 
-.task-card:hover {
-  transform: translateY(-5px);
-}
-
-.task-card h3 {
+.auth-container h1,
+.dashboard-container h2 {
   color: #e5ad45;
-  font-size: 22px;
-  margin-bottom: 15px;
+  text-align: center;
 }
 
-.task-card p {
-  color: #cccccc;
-  line-height: 1.6;
+.auth-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 25px;
 }
 
-.task-card strong {
-  display: block;
-  color: #f2bd50;
-  font-size: 18px;
-  margin-top: 20px;
+.auth-container input {
+  padding: 14px;
+  border: 1px solid #b88632;
+  border-radius: 8px;
+  background: #252525;
+  color: white;
+}
+
+.auth-container button,
+#logoutBtn {
+  padding: 13px;
+  background: #d6a13b;
+  color: #111;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.auth-container a {
+  color: #e5ad45;
 }
