@@ -47,3 +47,6 @@ submitButton.addEventListener("click", function () {
   submissionStatus.textContent =
     "Demo only: task submission is not enabled yet.";
 });
+submitButton.textContent = "Demo Submitted";
+submitButton.disabled = true;
+submitButton.style.opacity = "0.6";
