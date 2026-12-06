@@ -332,3 +332,28 @@ footer {
 .notification-area p {
   color: #fff;
 }
+@media (max-width: 600px) {
+  .dashboard-nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .dashboard-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-container {
+    padding: 15px;
+  }
+
+  .notification-area,
+  .help-section {
+    margin: 15px;
+    padding: 18px;
+  }
+
+  .task-grid {
+    grid-template-columns: 1fr;
+  }
+}
