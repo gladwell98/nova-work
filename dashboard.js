@@ -29,6 +29,17 @@ if (tasksError) {
   document.getElementById("availableCount").textContent = tasks.length;
   const taskList = document.createElement("div");
   taskList.className = "task-grid";
+  const { count: pendingTotal, error: pendingError } =
+  await supabaseClient
+    .from("task_submissions")
+    .select("*", { count: "exact", head: true })
+    .eq("user_id", session.user.id)
+    .eq("status", "pending");
+
+if (!pendingError) {
+  document.getElementById("pendingCount").textContent =
+    pendingTotal ?? 0;
+}
 
   tasks.forEach(task => {
     const card = document.createElement("article");
