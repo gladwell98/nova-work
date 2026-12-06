@@ -28,6 +28,38 @@ if (profileEmail) {
   profileEmail.textContent =
     "Email: " + session.user.email;
 }
+    const editProfileBtn = document.getElementById("editProfileBtn");
+const editProfileForm = document.getElementById("editProfileForm");
+const newProfileName = document.getElementById("newProfileName");
+const saveProfileBtn = document.getElementById("saveProfileBtn");
+const profileMessage = document.getElementById("profileMessage");
+
+editProfileBtn.addEventListener("click", function () {
+  editProfileForm.style.display = "block";
+  newProfileName.value = session.user.user_metadata.full_name || "";
+});
+
+saveProfileBtn.addEventListener("click", async function () {
+  const newName = newProfileName.value.trim();
+
+  if (!newName) {
+    profileMessage.textContent = "Please enter a name.";
+    return;
+  }
+
+  const { data, error } = await supabaseClient.auth.updateUser({
+    data: { full_name: newName }
+  });
+
+  if (error) {
+    profileMessage.textContent = "Unable to update your profile.";
+    return;
+  }
+
+  profileName.textContent = "Name: " + data.user.user_metadata.full_name;
+  profileMessage.textContent = "Profile updated successfully!";
+  editProfileForm.style.display = "none";
+});
 const tasksSection = document.getElementById("tasks");
 
 const { data: tasks, error: tasksError } = await supabaseClient
