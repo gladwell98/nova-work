@@ -38,3 +38,12 @@ document.addEventListener("DOMContentLoaded", async function () {
   taskMessage.textContent =
     "Demo listing only. No earnings or payments are being processed.";
 });
+const submitButton = document.getElementById("submitTaskBtn");
+const submissionStatus = document.getElementById("submissionStatus");
+
+submitButton.disabled = false;
+
+submitButton.addEventListener("click", function () {
+  submissionStatus.textContent =
+    "Demo only: task submission is not enabled yet.";
+});
