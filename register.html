@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | Nova Work</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section class="auth-container">
+    <h1>Create Your <span>Nova Work</span> Account</h1>
+
+    <form id="registerForm">
+      <input type="text" id="fullName" placeholder="Full name" required>
+      <input type="email" id="email" placeholder="Email address" required>
+      <input type="password" id="password" placeholder="Password (at least 8 characters)" minlength="8" required>
+      <button type="submit">Create Account</button>
+    </form>
+
+    <p id="message"></p>
+    <p>Already registered? <a href="login.html">Login here</a></p>
+    <a href="index.html">Back to Home</a>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase.js"></script>
+  <script src="register.js"></script>
+
+</body>
+</html>
