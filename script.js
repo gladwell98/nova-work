@@ -55,5 +55,20 @@ document.addEventListener("DOMContentLoaded", async function () {
     );
   }
 });
+.task-button {
+  background: #d4af37;
+  color: #111;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 12px;
+  transition: 0.3s;
+}
 
+.task-button:hover {
+  background: #f1cf58;
+  transform: translateY(-2px);
+}
 
