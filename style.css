@@ -298,3 +298,20 @@ footer {
 .dashboard-nav a:hover {
   color: #fff;
 }
+.notification-area {
+  background: #171717;
+  border: 1px solid #d4af37;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 25px auto;
+  max-width: 900px;
+}
+
+.notification-area h2 {
+  color: #d4af37;
+  margin-bottom: 10px;
+}
+
+.notification-area p {
+  color: #fff;
+}
