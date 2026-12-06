@@ -1,4 +1,21 @@
-/* AUTHENTICATION AND DASHBOARD */
+.help-section {
+  background: #171717;
+  border: 1px solid #d4af37;
+  border-radius: 10px;
+  padding: 25px;
+  margin: 40px auto;
+  max-width: 900px;
+}
+
+.help-section h2 {
+  color: #d4af37;
+  margin-bottom: 15px;
+}
+
+.help-section p {
+  color: #fff;
+  margin-bottom: 10px;
+}/* AUTHENTICATION AND DASHBOARD */
 
 .auth-container,
 .dashboard-container {
