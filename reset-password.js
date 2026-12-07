@@ -3,7 +3,14 @@ document.addEventListener("DOMContentLoaded", function () {
   const form = document.getElementById("resetPasswordForm");
   const status = document.getElementById("resetStatus");
 
-  form.addEventListener("submit", async function (event) {
+const { data, error } = await supabaseClient.auth.getSession();
+
+if (error || !data.session) {
+  status.textContent =
+    "Please open a valid password recovery link from your email.";
+  form.querySelector("button").disabled = true;
+  return;
+}
     event.preventDefault();
 
     const password = document.getElementById("newPassword").value;
