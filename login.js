@@ -28,3 +28,29 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   });
 });
+const forgotPassword = document.getElementById("forgotPassword");
+const resetMessage = document.getElementById("resetMessage");
+
+if (forgotPassword) {
+  forgotPassword.addEventListener("click", async function (event) {
+    event.preventDefault();
+
+    const email = document.getElementById("email").value.trim();
+
+    if (!email) {
+      resetMessage.textContent = "Enter your email address first.";
+      return;
+    }
+
+    const { error } = await supabaseClient.auth.resetPasswordForEmail(
+      email,
+      {
+        redirectTo: "https://gladwell98.github.io/nova-work/login.html"
+      }
+    );
+
+    resetMessage.textContent = error
+      ? "Unable to send the reset email. Please try again."
+      : "If the account exists, a password reset email will be sent.";
+  });
+}
