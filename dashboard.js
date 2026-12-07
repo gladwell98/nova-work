@@ -128,7 +128,13 @@ card.append(title, description, category, taskButton);
   }
 
   logoutBtn.addEventListener("click", async function () {
-    const { error } = await supabaseClient.auth.signOut();
+  const confirmLogout = confirm("Are you sure you want to log out?");
+
+  if (!confirmLogout) {
+    return;
+  }
+
+  const { error } = await supabaseClient.auth.signOut();
 
     if (error) {
       alert("Logout failed. Please try again.");
