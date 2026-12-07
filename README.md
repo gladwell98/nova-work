@@ -29,9 +29,18 @@ Nova Work is a task-platform demo designed to showcase a simple way of discoveri
 
 ## Project Status
 
-Currently a demonstration project.
+## Project Status
 
-No real earnings, withdrawals or payments are processed.
+Nova Work is currently in demo/testing mode.
+
+The platform demonstrates:
+- Account interface
+- Task discovery
+- User dashboard
+- Task details
+- Profile management
+
+No real earnings, withdrawals, or payments are processed.
 
 ## Live Website
 
