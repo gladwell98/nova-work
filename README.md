@@ -9,8 +9,6 @@ Nova Work is a task-platform demo designed to showcase a simple way of discoveri
 
 ## Features
 
-## Features
-
 - Responsive black-and-gold design
 - User registration and login interface
 - Personal dashboard
@@ -22,8 +20,6 @@ Nova Work is a task-platform demo designed to showcase a simple way of discoveri
 - Help and support section
 - Mobile-friendly layout
 
-## Technology
-
 ## Technology Stack
 
 | Technology | Purpose |
@@ -33,8 +29,6 @@ Nova Work is a task-platform demo designed to showcase a simple way of discoveri
 | JavaScript | Website functionality |
 | Supabase | Database and authentication |
 | GitHub Pages | Website hosting |
-
-## Project Status
 
 ## Project Status
 
@@ -59,3 +53,10 @@ Nova Work Project
 ## Website Preview
 
 ![Nova Work homepage](nova-work-preview.png)
+## Future Improvements
+
+- Improve task management
+- Add an administrator dashboard
+- Improve notification functionality
+- Add task submission tracking
+- Conduct further security testing
