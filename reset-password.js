@@ -3,7 +3,8 @@ document.addEventListener("DOMContentLoaded", function () {
   const form = document.getElementById("resetPasswordForm");
   const status = document.getElementById("resetStatus");
 
-const { data, error } = await supabaseClient.auth.getSession();
+form.addEventListener("submit", async function (event) {
+  const { data, error } = await supabaseClient.auth.getSession();
 
 if (error || !data.session) {
   status.textContent =
