@@ -45,7 +45,7 @@ if (forgotPassword) {
     const { error } = await supabaseClient.auth.resetPasswordForEmail(
       email,
       {
-        redirectTo: "https://gladwell98.github.io/nova-work/login.html"
+       redirectTo: "https://gladwell98.github.io/nova-work/reset-password.html"
       }
     );
 
