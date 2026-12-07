@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | Nova Work</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 class="logo">NOVA WORK</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="dashboard.html">User Dashboard</a>
+    </nav>
+  </header>
+
+  <main class="dashboard-container">
+    <section class="dashboard-welcome">
+      <p class="tagline">NOVA WORK MANAGEMENT</p>
+      <h2>Administrator Dashboard</h2>
+      <p>Manage task listings in demo mode.</p>
+      <p class="demo-notice">
+        Demo interface only. Administrator access is not yet secured.
+        Do not use this page to manage real users or payments.
+      </p>
+    </section>
+
+    <section class="dashboard-welcome">
+      <h2>Add a Task</h2>
+      <form id="addTaskForm">
+        <input id="taskTitle" type="text"
+          placeholder="Task title" required>
+
+        <textarea id="taskDescription"
+          placeholder="Task description" required></textarea>
+
+        <input id="taskCategory" type="text"
+          placeholder="Task category" required>
+
+        <input id="taskReward" type="number"
+          placeholder="Listed reward (KSh)" min="0" required>
+
+        <button class="task-button" type="submit">
+          Add Demo Task
+        </button>
+      </form>
+      <p id="adminMessage"></p>
+    </section>
+
+    <section class="dashboard-welcome">
+      <h2>Task Listings</h2>
+      <div id="adminTaskList">
+        Loading tasks...
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
