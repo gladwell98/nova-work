@@ -9,15 +9,18 @@ Nova Work is a task-platform demo designed to showcase a simple way of discoveri
 
 ## Features
 
+## Features
+
+- Responsive black-and-gold design
 - User registration and login interface
 - Personal dashboard
-- Available task listings
-- Task details
-- Demo task submissions
-- Profile management
+- Available task listings from Supabase
+- Individual task details
+- Demo task submission interface
+- Profile editing
 - Password recovery interface
 - Help and support section
-- Responsive design
+- Mobile-friendly layout
 
 ## Technology
 
