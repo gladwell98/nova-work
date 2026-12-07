@@ -24,11 +24,15 @@ Nova Work is a task-platform demo designed to showcase a simple way of discoveri
 
 ## Technology
 
-- HTML
-- CSS
-- JavaScript
-- Supabase
-- GitHub Pages
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| HTML | Website structure |
+| CSS | Styling and layout |
+| JavaScript | Website functionality |
+| Supabase | Database and authentication |
+| GitHub Pages | Website hosting |
 
 ## Project Status
 
