@@ -152,5 +152,18 @@ if (backToTopBtn) {
       top: 0,
       behavior: "smooth"
     });
+ const supportForm = document.getElementById("supportForm");
+const supportStatus = document.getElementById("supportStatus");
+
+if (supportForm) {
+  supportForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    supportStatus.textContent =
+      "Demo only — your message has not been sent or stored.";
+
+    supportForm.reset();
+  });
+}
   });
 }
