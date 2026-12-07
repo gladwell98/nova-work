@@ -40,3 +40,6 @@ https://gladwell98.github.io/nova-work/
 ## Developer
 
 Nova Work Project
+## Website Preview
+
+![Nova Work homepage](nova-work-preview.png)
