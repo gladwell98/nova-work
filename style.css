@@ -392,3 +392,35 @@ footer {
   background: #f1cf58;
   transform: translateY(-2px);
 }
+#supportForm {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 500px;
+  margin-top: 20px;
+}
+
+#supportForm input,
+#supportForm textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #c9a227;
+  border-radius: 6px;
+  background: #111;
+  color: white;
+  font-size: 15px;
+}
+
+#supportForm textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+#supportForm input:focus,
+#supportForm textarea:focus {
+  outline: 2px solid #c9a227;
+}
+
+#supportStatus {
+  color: #c9a227;
+}
