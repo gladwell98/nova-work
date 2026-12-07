@@ -433,3 +433,46 @@ footer {
   border-radius: 6px;
   line-height: 1.6;
 }
+
+/* ADMIN DASHBOARD */
+
+#addTaskForm {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 550px;
+  margin-top: 20px;
+}
+
+#addTaskForm input,
+#addTaskForm textarea {
+  width: 100%;
+  padding: 13px;
+  background: #111;
+  color: white;
+  border: 1px solid #c9a227;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+#addTaskForm textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+#addTaskForm input:focus,
+#addTaskForm textarea:focus {
+  outline: 2px solid #c9a227;
+}
+
+#adminMessage {
+  color: #c9a227;
+  margin-top: 15px;
+}
+
+#adminTaskList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
