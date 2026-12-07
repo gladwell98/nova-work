@@ -1,2 +1,42 @@
 # nova-work
 Nova Work task platform 
+
+# NOVA WORK
+
+### Opportunities. Creativity. Progress.
+
+Nova Work is a task-platform demo designed to showcase a simple way of discovering tasks and managing task submissions.
+
+## Features
+
+- User registration and login interface
+- Personal dashboard
+- Available task listings
+- Task details
+- Demo task submissions
+- Profile management
+- Password recovery interface
+- Help and support section
+- Responsive design
+
+## Technology
+
+- HTML
+- CSS
+- JavaScript
+- Supabase
+- GitHub Pages
+
+## Project Status
+
+Currently a demonstration project.
+
+No real earnings, withdrawals or payments are processed.
+
+## Live Website
+
+https://gladwell98.github.io/nova-work/
+
+## Developer
+
+Nova Work Project
