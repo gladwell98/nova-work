@@ -424,3 +424,12 @@ footer {
 #supportStatus {
   color: #c9a227;
 }
+.demo-notice {
+  background: #211b0b;
+  border-left: 4px solid #c9a227;
+  color: #f0d77a;
+  padding: 14px;
+  margin-top: 15px;
+  border-radius: 6px;
+  line-height: 1.6;
+}
