@@ -1,5 +1,21 @@
 
 document.addEventListener("DOMContentLoaded", async function () {
+    const { data: sessionData } = await supabaseClient.auth.getSession();
+  const session = sessionData.session;
+
+  if (!session) {
+    window.location.href = "login.html";
+    return;
+  }
+
+  const { data: adminCheck, error: adminError } =
+    await supabaseClient.functions.invoke("admin-check");
+
+  if (adminError || !adminCheck?.isAdmin) {
+    document.body.innerHTML =
+      "<h2>Access denied. Administrator access required.</h2>";
+    return;
+  }
   const taskList = document.getElementById("adminTaskList");
   const adminMessage = document.getElementById("adminMessage");
   const addTaskForm = document.getElementById("addTaskForm");
