@@ -3,7 +3,7 @@ document.addEventListener("DOMContentLoaded", async function () {
   const form = document.getElementById("resetPasswordForm");
   const status = document.getElementById("resetStatus");
 
-form.addEventListener("submit", async function (event) {
+
   const { data, error } = await supabaseClient.auth.getSession();
 
 if (error || !data.session) {
@@ -12,6 +12,7 @@ if (error || !data.session) {
   form.querySelector("button").disabled = true;
   return;
 }
+  form.addEventListener("submit", async function (event) {
     event.preventDefault();
 
     const password = document.getElementById("newPassword").value;
